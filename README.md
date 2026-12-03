@@ -152,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0104-maximum-depth-of-binary-tree](https://github.com/Somil-Jain24/LeetCode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0279-perfect-squares](https://github.com/Somil-Jain24/LeetCode/tree/master/0279-perfect-squares) |
 | [1202-smallest-string-with-swaps](https://github.com/Somil-Jain24/LeetCode/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Somil-Jain24/LeetCode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Somil-Jain24/LeetCode/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Enumeration
 |  |
@@ -178,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0437-path-sum-iii](https://github.com/Somil-Jain24/LeetCode/tree/master/0437-path-sum-iii) |
 | [0872-leaf-similar-trees](https://github.com/Somil-Jain24/LeetCode/tree/master/0872-leaf-similar-trees) |
 | [1202-smallest-string-with-swaps](https://github.com/Somil-Jain24/LeetCode/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Somil-Jain24/LeetCode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/Somil-Jain24/LeetCode/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Somil-Jain24/LeetCode/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Somil-Jain24/LeetCode/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -307,5 +309,14 @@ A collection of LeetCode questions to ace the coding interview!
 ## Graph Theory
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Somil-Jain24/LeetCode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/Somil-Jain24/LeetCode/tree/master/2076-process-restricted-friend-requests) |
+## Topological Sort
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Somil-Jain24/LeetCode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Somil-Jain24/LeetCode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
