@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Somil-Jain24/LeetCode/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/Somil-Jain24/LeetCode/tree/master/1882-process-tasks-using-servers) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Somil-Jain24/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Somil-Jain24/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Somil-Jain24/LeetCode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Somil-Jain24/LeetCode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Somil-Jain24/LeetCode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -184,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Somil-Jain24/LeetCode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/Somil-Jain24/LeetCode/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Somil-Jain24/LeetCode/tree/master/1448-count-good-nodes-in-binary-tree) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Somil-Jain24/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Somil-Jain24/LeetCode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Binary Tree
 |  |
@@ -315,6 +317,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Somil-Jain24/LeetCode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/Somil-Jain24/LeetCode/tree/master/2076-process-restricted-friend-requests) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Somil-Jain24/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
 ## Topological Sort
 |  |
 | ------- |
@@ -327,4 +330,16 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Somil-Jain24/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Somil-Jain24/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Somil-Jain24/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Somil-Jain24/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
