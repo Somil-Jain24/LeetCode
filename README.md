@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Somil-Jain24/LeetCode/tree/master/0001-two-sum) |
+| [0149-max-points-on-a-line](https://github.com/Somil-Jain24/LeetCode/tree/master/0149-max-points-on-a-line) |
 | [0242-valid-anagram](https://github.com/Somil-Jain24/LeetCode/tree/master/0242-valid-anagram) |
 | [1202-smallest-string-with-swaps](https://github.com/Somil-Jain24/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1207-unique-number-of-occurrences](https://github.com/Somil-Jain24/LeetCode/tree/master/1207-unique-number-of-occurrences) |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0001-two-sum](https://github.com/Somil-Jain24/LeetCode/tree/master/0001-two-sum) |
 | [0063-unique-paths-ii](https://github.com/Somil-Jain24/LeetCode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Somil-Jain24/LeetCode/tree/master/0064-minimum-path-sum) |
+| [0149-max-points-on-a-line](https://github.com/Somil-Jain24/LeetCode/tree/master/0149-max-points-on-a-line) |
 | [0198-house-robber](https://github.com/Somil-Jain24/LeetCode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Somil-Jain24/LeetCode/tree/master/0213-house-robber-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Somil-Jain24/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -102,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0050-powx-n](https://github.com/Somil-Jain24/LeetCode/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/Somil-Jain24/LeetCode/tree/master/0062-unique-paths) |
 | [0069-sqrtx](https://github.com/Somil-Jain24/LeetCode/tree/master/0069-sqrtx) |
+| [0149-max-points-on-a-line](https://github.com/Somil-Jain24/LeetCode/tree/master/0149-max-points-on-a-line) |
 | [0172-factorial-trailing-zeroes](https://github.com/Somil-Jain24/LeetCode/tree/master/0172-factorial-trailing-zeroes) |
 | [0279-perfect-squares](https://github.com/Somil-Jain24/LeetCode/tree/master/0279-perfect-squares) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Somil-Jain24/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -367,4 +370,16 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/Somil-Jain24/LeetCode/tree/master/2301-match-substring-after-replacement) |
+## Geometry
+|  |
+| ------- |
+| [0149-max-points-on-a-line](https://github.com/Somil-Jain24/LeetCode/tree/master/0149-max-points-on-a-line) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [0149-max-points-on-a-line](https://github.com/Somil-Jain24/LeetCode/tree/master/0149-max-points-on-a-line) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [0149-max-points-on-a-line](https://github.com/Somil-Jain24/LeetCode/tree/master/0149-max-points-on-a-line) |
 <!---LeetCode Topics End-->
