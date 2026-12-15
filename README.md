@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Somil-Jain24/LeetCode/tree/master/0015-3sum) |
+| [0088-merge-sorted-array](https://github.com/Somil-Jain24/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0242-valid-anagram](https://github.com/Somil-Jain24/LeetCode/tree/master/0242-valid-anagram) |
 | [1202-smallest-string-with-swaps](https://github.com/Somil-Jain24/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Somil-Jain24/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0015-3sum](https://github.com/Somil-Jain24/LeetCode/tree/master/0015-3sum) |
 | [0063-unique-paths-ii](https://github.com/Somil-Jain24/LeetCode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Somil-Jain24/LeetCode/tree/master/0064-minimum-path-sum) |
+| [0088-merge-sorted-array](https://github.com/Somil-Jain24/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0149-max-points-on-a-line](https://github.com/Somil-Jain24/LeetCode/tree/master/0149-max-points-on-a-line) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Somil-Jain24/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0198-house-robber](https://github.com/Somil-Jain24/LeetCode/tree/master/0198-house-robber) |
@@ -317,6 +319,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Somil-Jain24/LeetCode/tree/master/0015-3sum) |
+| [0088-merge-sorted-array](https://github.com/Somil-Jain24/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Somil-Jain24/LeetCode/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Somil-Jain24/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Somil-Jain24/LeetCode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
