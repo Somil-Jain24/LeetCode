@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0063-unique-paths-ii](https://github.com/Somil-Jain24/LeetCode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Somil-Jain24/LeetCode/tree/master/0064-minimum-path-sum) |
 | [0149-max-points-on-a-line](https://github.com/Somil-Jain24/LeetCode/tree/master/0149-max-points-on-a-line) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Somil-Jain24/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0198-house-robber](https://github.com/Somil-Jain24/LeetCode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Somil-Jain24/LeetCode/tree/master/0213-house-robber-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Somil-Jain24/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -279,6 +280,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Somil-Jain24/LeetCode/tree/master/0069-sqrtx) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Somil-Jain24/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Somil-Jain24/LeetCode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Somil-Jain24/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3934-smallest-unique-subarray](https://github.com/Somil-Jain24/LeetCode/tree/master/3934-smallest-unique-subarray) |
@@ -316,6 +318,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0015-3sum](https://github.com/Somil-Jain24/LeetCode/tree/master/0015-3sum) |
 | [0125-valid-palindrome](https://github.com/Somil-Jain24/LeetCode/tree/master/0125-valid-palindrome) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Somil-Jain24/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Somil-Jain24/LeetCode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Somil-Jain24/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/Somil-Jain24/LeetCode/tree/master/3983-subsequence-after-one-replacement) |
