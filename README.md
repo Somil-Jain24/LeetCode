@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/Somil-Jain24/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0242-valid-anagram](https://github.com/Somil-Jain24/LeetCode/tree/master/0242-valid-anagram) |
 | [1202-smallest-string-with-swaps](https://github.com/Somil-Jain24/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Somil-Jain24/LeetCode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Somil-Jain24/LeetCode/tree/master/0001-two-sum) |
+| [0014-longest-common-prefix](https://github.com/Somil-Jain24/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/Somil-Jain24/LeetCode/tree/master/0015-3sum) |
 | [0063-unique-paths-ii](https://github.com/Somil-Jain24/LeetCode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Somil-Jain24/LeetCode/tree/master/0064-minimum-path-sum) |
@@ -389,4 +391,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/Somil-Jain24/LeetCode/tree/master/0149-max-points-on-a-line) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/Somil-Jain24/LeetCode/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
