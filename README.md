@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0001-two-sum](https://github.com/Somil-Jain24/LeetCode/tree/master/0001-two-sum) |
 | [0149-max-points-on-a-line](https://github.com/Somil-Jain24/LeetCode/tree/master/0149-max-points-on-a-line) |
+| [0169-majority-element](https://github.com/Somil-Jain24/LeetCode/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/Somil-Jain24/LeetCode/tree/master/0242-valid-anagram) |
 | [1202-smallest-string-with-swaps](https://github.com/Somil-Jain24/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1207-unique-number-of-occurrences](https://github.com/Somil-Jain24/LeetCode/tree/master/1207-unique-number-of-occurrences) |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0015-3sum](https://github.com/Somil-Jain24/LeetCode/tree/master/0015-3sum) |
 | [0088-merge-sorted-array](https://github.com/Somil-Jain24/LeetCode/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/Somil-Jain24/LeetCode/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/Somil-Jain24/LeetCode/tree/master/0242-valid-anagram) |
 | [1202-smallest-string-with-swaps](https://github.com/Somil-Jain24/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Somil-Jain24/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -66,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0088-merge-sorted-array](https://github.com/Somil-Jain24/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0149-max-points-on-a-line](https://github.com/Somil-Jain24/LeetCode/tree/master/0149-max-points-on-a-line) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Somil-Jain24/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0169-majority-element](https://github.com/Somil-Jain24/LeetCode/tree/master/0169-majority-element) |
 | [0198-house-robber](https://github.com/Somil-Jain24/LeetCode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Somil-Jain24/LeetCode/tree/master/0213-house-robber-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Somil-Jain24/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -273,6 +276,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Divide and Conquer
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Somil-Jain24/LeetCode/tree/master/0169-majority-element) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Somil-Jain24/LeetCode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Somil-Jain24/LeetCode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Union-Find
@@ -409,4 +413,12 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Somil-Jain24/LeetCode/tree/master/0014-longest-common-prefix) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Somil-Jain24/LeetCode/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Somil-Jain24/LeetCode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
