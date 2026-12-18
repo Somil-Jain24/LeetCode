@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/Somil-Jain24/LeetCode/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Somil-Jain24/LeetCode/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Somil-Jain24/LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Somil-Jain24/LeetCode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Somil-Jain24/LeetCode/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Somil-Jain24/LeetCode/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3693-climbing-stairs-ii](https://github.com/Somil-Jain24/LeetCode/tree/master/3693-climbing-stairs-ii) |
@@ -166,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Somil-Jain24/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Somil-Jain24/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Somil-Jain24/LeetCode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Somil-Jain24/LeetCode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Somil-Jain24/LeetCode/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3693-climbing-stairs-ii](https://github.com/Somil-Jain24/LeetCode/tree/master/3693-climbing-stairs-ii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Somil-Jain24/LeetCode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -337,6 +339,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Somil-Jain24/LeetCode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2256-minimum-average-difference](https://github.com/Somil-Jain24/LeetCode/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Somil-Jain24/LeetCode/tree/master/3364-minimum-positive-sum-subarray) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Somil-Jain24/LeetCode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Two Pointers
 |  |
 | ------- |
@@ -442,4 +445,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Somil-Jain24/LeetCode/tree/master/0020-valid-parentheses) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Somil-Jain24/LeetCode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
