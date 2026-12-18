@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Somil-Jain24/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Somil-Jain24/LeetCode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0149-max-points-on-a-line](https://github.com/Somil-Jain24/LeetCode/tree/master/0149-max-points-on-a-line) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Somil-Jain24/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Somil-Jain24/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/Somil-Jain24/LeetCode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Somil-Jain24/LeetCode/tree/master/0189-rotate-array) |
@@ -129,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0062-unique-paths](https://github.com/Somil-Jain24/LeetCode/tree/master/0062-unique-paths) |
 | [0069-sqrtx](https://github.com/Somil-Jain24/LeetCode/tree/master/0069-sqrtx) |
 | [0149-max-points-on-a-line](https://github.com/Somil-Jain24/LeetCode/tree/master/0149-max-points-on-a-line) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Somil-Jain24/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0172-factorial-trailing-zeroes](https://github.com/Somil-Jain24/LeetCode/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/Somil-Jain24/LeetCode/tree/master/0189-rotate-array) |
 | [0279-perfect-squares](https://github.com/Somil-Jain24/LeetCode/tree/master/0279-perfect-squares) |
@@ -403,6 +405,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0020-valid-parentheses](https://github.com/Somil-Jain24/LeetCode/tree/master/0020-valid-parentheses) |
 | [0071-simplify-path](https://github.com/Somil-Jain24/LeetCode/tree/master/0071-simplify-path) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Somil-Jain24/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/Somil-Jain24/LeetCode/tree/master/0155-min-stack) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Somil-Jain24/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Eulerian Circuit
