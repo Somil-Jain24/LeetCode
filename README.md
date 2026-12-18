@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Somil-Jain24/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Somil-Jain24/LeetCode/tree/master/0020-valid-parentheses) |
+| [0071-simplify-path](https://github.com/Somil-Jain24/LeetCode/tree/master/0071-simplify-path) |
 | [0125-valid-palindrome](https://github.com/Somil-Jain24/LeetCode/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/Somil-Jain24/LeetCode/tree/master/0242-valid-anagram) |
 | [1202-smallest-string-with-swaps](https://github.com/Somil-Jain24/LeetCode/tree/master/1202-smallest-string-with-swaps) |
@@ -400,6 +401,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Somil-Jain24/LeetCode/tree/master/0020-valid-parentheses) |
+| [0071-simplify-path](https://github.com/Somil-Jain24/LeetCode/tree/master/0071-simplify-path) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Somil-Jain24/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Eulerian Circuit
 |  |
