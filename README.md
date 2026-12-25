@@ -143,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0172-factorial-trailing-zeroes](https://github.com/Somil-Jain24/LeetCode/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/Somil-Jain24/LeetCode/tree/master/0189-rotate-array) |
 | [0279-perfect-squares](https://github.com/Somil-Jain24/LeetCode/tree/master/0279-perfect-squares) |
+| [0319-bulb-switcher](https://github.com/Somil-Jain24/LeetCode/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Somil-Jain24/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0509-fibonacci-number](https://github.com/Somil-Jain24/LeetCode/tree/master/0509-fibonacci-number) |
 | [1137-n-th-tribonacci-number](https://github.com/Somil-Jain24/LeetCode/tree/master/1137-n-th-tribonacci-number) |
@@ -475,4 +476,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/Somil-Jain24/LeetCode/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Somil-Jain24/LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
