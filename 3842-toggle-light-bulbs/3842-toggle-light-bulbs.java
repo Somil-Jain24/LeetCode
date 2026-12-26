@@ -20,7 +20,3 @@ class Solution {
     }
 }
 
-
-// ArrayList<Integer> numbers = new ArrayList<>(List.of(10, 20, 30));
-// numbers.remove(1);                  // Removes index 1 (value 20)
-// numbers.remove(Integer.valueOf(10)); // Removes value 10
